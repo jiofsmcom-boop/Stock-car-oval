@@ -1,0 +1,8 @@
+GET YOUR APK (free, needs a GitHub account; a computer is easiest)
+1. Unzip this file.
+2. On github.com create a new repository.
+3. Upload everything, INCLUDING the .github folder. If the upload skips it, choose
+   "Add file > Create new file", name it .github/workflows/apk.yml and paste that file's text.
+4. Open the Actions tab, pick "Build APK", press "Run workflow" if it has not started.
+5. When it finishes, open the run and download "stock-car-oval-apk".
+6. Unzip it, copy app-debug.apk to your phone, open it and allow "install unknown apps".
